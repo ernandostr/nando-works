@@ -1,3 +1,9 @@
+.wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
 .canvas {
   display: block;
   width: 100%;
@@ -12,4 +18,25 @@
 
 .canvas[data-ready] {
   opacity: 1;
+}
+
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--black);
+  font: 500 12px/1.2 var(--font);
+  white-space: nowrap;
+  cursor: pointer;
+  animation: hintIn 0.4s ease both;
+}
+
+@keyframes hintIn {
+  from { opacity: 0; transform: translate(-50%, 4px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
 }
