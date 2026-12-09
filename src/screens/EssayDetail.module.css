@@ -79,7 +79,7 @@
 }
 
 .kv {
-  background: var(--white);
+  background: var(--grey-100);
   border-radius: 6px;
   padding: 20px 24px;
   display: flex;

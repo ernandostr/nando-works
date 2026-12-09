@@ -303,7 +303,7 @@
 }
 
 .bigStat {
-  background: #ffffff;
+  background: var(--grey-100);
   padding: 48px 40px;
 }
 

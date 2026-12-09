@@ -24,18 +24,13 @@ html {
   -moz-osx-font-smoothing: grayscale;
   scroll-behavior: smooth;
   /* Explicit background on html prevents dark browser chrome bleeding through */
-  background-color: #D6D6D6;
+  background-color: #ffffff;
 }
 
 body {
   opacity: 0;
   transition: opacity 0.45s ease;
-  background-color: #D6D6D6;
-  background-image:
-    radial-gradient(ellipse 90% 80% at -5% -5%, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0.30) 35%, transparent 60%),
-    radial-gradient(ellipse 55% 50% at 8% 18%,  rgba(255,255,255,0.45) 0%, transparent 50%),
-    radial-gradient(ellipse 40% 55% at 92% 88%, rgba(180,180,180,0.20) 0%, transparent 60%),
-    radial-gradient(ellipse 35% 30% at 75% 5%,  rgba(255,255,255,0.12) 0%, transparent 50%);
+  background-color: #ffffff;
   color: var(--black);
   overflow-x: hidden;
   /* viewport-fit=cover lets the page run under the iOS status bar; keep content clear of it */
@@ -57,16 +52,12 @@ body {
   }
 
   html {
-    background-color: #D6D6D6 !important;
+    background-color: #ffffff !important;
   }
 
   body {
-    background-color: #D6D6D6 !important;
-    background-image:
-      radial-gradient(ellipse 90% 80% at -5% -5%, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0.30) 35%, transparent 60%),
-      radial-gradient(ellipse 55% 50% at 8% 18%,  rgba(255,255,255,0.45) 0%, transparent 50%),
-      radial-gradient(ellipse 40% 55% at 92% 88%, rgba(180,180,180,0.20) 0%, transparent 60%),
-      radial-gradient(ellipse 35% 30% at 75% 5%,  rgba(255,255,255,0.12) 0%, transparent 50%) !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
     color: #0C0C0C !important;
   }
 }
