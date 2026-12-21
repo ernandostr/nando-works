@@ -1,7 +1,16 @@
 import { projects } from '../data/projects.js';
+import LoopVideo from './LoopVideo.jsx';
 import styles from './Portfolio.module.css';
 
-function ImageGrid({ images, title, comingSoon }) {
+function ImageGrid({ images, video, poster, title, comingSoon }) {
+  if (video) {
+    return (
+      <div className={styles.images}>
+        <LoopVideo src={video} poster={poster} label={title} className={styles.imageHero} />
+      </div>
+    );
+  }
+
   if (images.length > 0) {
     return (
       <div className={styles.images}>
@@ -53,7 +62,7 @@ function ProjectCard({ project }) {
         <div className={styles.cardRight}>
           <p className={styles.tldr}>{project.tldr}</p>
           {project.comingSoon ? (
-            <span className={styles.comingSoon}>More detail design process coming soon</span>
+            <span className={styles.comingSoon}>Soon</span>
           ) : (
             <a href={`/work/${project.slug}`} className={styles.readMore}>
               Read more
@@ -66,7 +75,13 @@ function ProjectCard({ project }) {
       </div>
 
       {/* Full-width image grid */}
-      <ImageGrid images={project.images} title={project.title} comingSoon={project.comingSoon} />
+      <ImageGrid
+        images={project.images}
+        video={project.video}
+        poster={project.poster}
+        title={project.title}
+        comingSoon={project.comingSoon}
+      />
     </article>
   );
 }
